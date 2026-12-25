@@ -1,13 +1,10 @@
-cookbook-rb-reputation-go CHANGELOG
+cookbook-rb-reputation CHANGELOG
 ===============
 
 ## 2.0.0
 
   - Miguel Negrón
     - [1221b26] Merge pull request #4 from redBorder/feature/redborder_reputation_go
-  - manegron
-    - [1221b26] Merge pull request #4 from redBorder/feature/redborder_reputation_go
-    - [246d808] Configure the Go redborder-reputation instead of the Java rb-reputation
 
 ## 1.0.0
 
