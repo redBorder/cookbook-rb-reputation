@@ -1,6 +1,13 @@
 cookbook-rb-reputation CHANGELOG
 ===============
 
+## 2.0.1
+
+  - Miguel Negrón
+    - [d08778f] Merge pull request #5 from redBorder/feature/sbom
+  - manegron
+    - [d08778f] Generate the SBOM and the vulnerability report of each release
+
 ## 2.0.0
 
   - Miguel Negrón
