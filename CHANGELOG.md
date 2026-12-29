@@ -1,6 +1,13 @@
 cookbook-rb-reputation CHANGELOG
 ===============
 
+## 2.1.0
+
+  - Miguel Negrón
+    - [7e64c0a] Merge pull request #6 from redBorder/bugfix/#27893_listen_sync_network
+  - manegron
+    - [7e64c0a] Listen only in localhost and the sync network
+
 ## 2.0.1
 
   - Miguel Negrón
