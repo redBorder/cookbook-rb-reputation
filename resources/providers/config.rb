@@ -1,6 +1,8 @@
 # Cookbook:: rb-reputation
 # Provider:: config
 
+include Reputation::Helpers
+
 action :add do
   begin
     config_dir = new_resource.config_dir
@@ -10,6 +12,9 @@ action :add do
     loaders = node['redborder']['manager']['loaders'] || {}
     proxy = node['redborder']['proxy'] || {}
     proxy_address = proxy['address'].to_s.empty? ? '' : "#{proxy['address']}:#{proxy['port']}"
+    # Read before this run upgrades redborder-reputation: after an upgrade to
+    # 1.2.0 the list of addresses is written in the next run
+    listen = listen_addresses(new_resource.port)
 
     # The Java rb-reputation is replaced by redborder-reputation (same port and API)
     service 'rb-reputation' do
@@ -33,7 +38,7 @@ action :add do
       retries 2
       sensitive true
       cookbook 'rb-reputation'
-      variables(port: new_resource.port,
+      variables(listen: listen,
                 aerospike_hosts: aerospike_hosts,
                 virustotal_api_key: loaders['virustotal_api_key'].to_s,
                 metadefender_api_key: loaders['metascan_api_key'].to_s,
