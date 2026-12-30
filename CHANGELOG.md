@@ -1,6 +1,13 @@
 cookbook-rb-reputation CHANGELOG
 ===============
 
+## 2.1.3
+
+  - Miguel Negrón
+    - [d0c949a] Merge pull request #12 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [fcd63c9] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 2.1.2
 
   - Miguel Negrón
