@@ -1,6 +1,13 @@
 cookbook-rb-reputation CHANGELOG
 ===============
 
+## 2.1.1
+
+  - Miguel Negrón
+    - [382c0de] Merge pull request #7 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [4c2b89a] Pin the CI tools and restrict the workflow token
+
 ## 2.1.0
 
   - Miguel Negrón
