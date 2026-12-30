@@ -1,6 +1,13 @@
 cookbook-rb-reputation CHANGELOG
 ===============
 
+## 2.1.2
+
+  - Miguel Negrón
+    - [51fbb13] Merge pull request #11 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [822509c] Update the pinned actions to their Node 24 versions
+
 ## 2.1.1
 
   - Miguel Negrón
